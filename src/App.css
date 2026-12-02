@@ -257,6 +257,14 @@
   gap: clamp(2.25rem, 5vw, 4rem);
 }
 
+.hero-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 1.4rem;
+}
+
 .hero-pill {
   display: inline-flex;
   align-items: center;
@@ -269,7 +277,23 @@
   font-size: 0.85rem;
   font-weight: 600;
   color: var(--text-secondary);
-  margin-bottom: 1.4rem;
+}
+
+.hero-version-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  background: linear-gradient(
+    135deg,
+    rgba(8, 145, 178, 0.14) 0%,
+    rgba(109, 40, 217, 0.14) 100%
+  );
+  border: 1px solid rgba(8, 145, 178, 0.35);
+  color: var(--accent-turquoise-dark);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
 }
 
 .hero-pill-badge {

@@ -634,9 +634,12 @@ function App() {
         <section id="inicio" className="hero-section">
           <div className="container hero-grid">
             <div>
-              <div className="hero-pill">
-                <span className="hero-pill-badge">Agencia creativa</span>
-                <span>Producto digital, diseño e ingeniería</span>
+              <div className="hero-meta-row">
+                <div className="hero-pill">
+                  <span className="hero-pill-badge">Agencia creativa</span>
+                  <span>Producto digital, diseño e ingeniería</span>
+                </div>
+                <span className="hero-version-tag">Versión 2</span>
               </div>
 
               <h1 className="hero-title">
@@ -645,8 +648,7 @@ function App() {
               </h1>
 
               <p className="hero-subtitle">
-                En NOVA Studio combinamos criterio editorial, diseño de interfaces y desarrollo web
-                moderno para transformar ideas complejas en productos claros, rápidos y duraderos.
+                Ideas creativas que se convierten en experiencias digitales
               </p>
 
               <div className="hero-actions">
