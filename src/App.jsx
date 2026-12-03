@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import './App.css'
 
 const NAV_LINKS = [
@@ -155,6 +155,7 @@ const PROJECTS = [
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 const CURRENT_YEAR = new Date().getFullYear()
+const BACK_TO_TOP_SCROLL_THRESHOLD = 400
 
 function ServiceIcon({ type }) {
   if (type === 'design') {
@@ -464,6 +465,8 @@ function HeroComposition() {
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false)
+  const [showBackToTop, setShowBackToTop] = useState(false)
+  const homeLinkRef = useRef(null)
   const [activeFilter, setActiveFilter] = useState('Todos')
   const [selectedProject, setSelectedProject] = useState(null)
   const [formValues, setFormValues] = useState({
@@ -474,6 +477,16 @@ function App() {
   const [formErrors, setFormErrors] = useState({})
   const [submittedDemo, setSubmittedDemo] = useState(null)
 
+  useEffect(() => {
+    function updateBackToTopVisibility() {
+      setShowBackToTop(window.scrollY >= BACK_TO_TOP_SCROLL_THRESHOLD)
+    }
+
+    updateBackToTopVisibility()
+    window.addEventListener('scroll', updateBackToTopVisibility, { passive: true })
+    return () => window.removeEventListener('scroll', updateBackToTopVisibility)
+  }, [])
+
   const filteredProjects =
     activeFilter === 'Todos'
       ? PROJECTS
@@ -481,6 +494,11 @@ function App() {
 
   function handleNavLinkClick() {
     setMenuOpen(false)
+  }
+
+  function handleBackToTop() {
+    homeLinkRef.current?.focus({ preventScroll: true })
+    window.scrollTo({ top: 0, behavior: 'auto' })
   }
 
   // Lleva al formulario de contacto con un mensaje inicial según el servicio o proyecto elegido
@@ -574,6 +592,7 @@ function App() {
       >
         <div className="container header-inner">
           <a
+            ref={homeLinkRef}
             href="#inicio"
             className="brand-logo"
             aria-label="Kroma Studio, ir al inicio"
@@ -1109,6 +1128,13 @@ function App() {
           </nav>
         </div>
       </footer>
+
+      {showBackToTop && !selectedProject && !menuOpen && (
+        <button type="button" className="btn-primary back-to-top" onClick={handleBackToTop}>
+          <span aria-hidden="true">↑</span>
+          Volver arriba
+        </button>
+      )}
     </div>
   )
 }
