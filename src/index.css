@@ -5,21 +5,21 @@
   --text-primary: #14213d;
   --text-secondary: #475569;
   --text-muted: #64748b;
-  --accent-violet: #6d28d9;
-  --accent-violet-dark: #5b21b6;
-  --accent-turquoise: #0891b2;
-  --accent-turquoise-dark: #0e7490;
-  --gradient-brand: linear-gradient(135deg, #6d28d9 0%, #0891b2 100%);
+  --accent-primary: #1d4ed8;
+  --accent-primary-dark: #1e40af;
+  --accent-secondary: #0f766e;
+  --accent-secondary-dark: #115e59;
+  --gradient-brand: linear-gradient(135deg, #1d4ed8 0%, #0f766e 100%);
   --gradient-soft: linear-gradient(
     135deg,
-    rgba(109, 40, 217, 0.08) 0%,
-    rgba(8, 145, 178, 0.08) 100%
+    rgba(29, 78, 216, 0.09) 0%,
+    rgba(15, 118, 110, 0.09) 100%
   );
   --border-subtle: rgba(20, 33, 61, 0.09);
   --border-strong: rgba(20, 33, 61, 0.18);
   --shadow-sm: 0 4px 16px -4px rgba(20, 33, 61, 0.06);
   --shadow-md: 0 18px 40px -18px rgba(20, 33, 61, 0.14);
-  --shadow-lg: 0 24px 60px -20px rgba(109, 40, 217, 0.18);
+  --shadow-lg: 0 24px 60px -20px rgba(29, 78, 216, 0.2);
   --radius-sm: 10px;
   --radius-md: 16px;
   --radius-lg: 24px;
@@ -75,6 +75,6 @@ a {
 }
 
 :focus-visible {
-  outline: 2px solid var(--accent-violet);
+  outline: 2px solid var(--accent-primary);
   outline-offset: 3px;
 }

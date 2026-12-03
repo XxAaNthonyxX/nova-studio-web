@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
   <defs>
-    <linearGradient id="novaGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#6D28D9" />
-      <stop offset="100%" stop-color="#0891B2" />
+    <linearGradient id="kromaGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D4ED8" />
+      <stop offset="100%" stop-color="#0F766E" />
     </linearGradient>
   </defs>
   <rect width="64" height="64" rx="16" fill="#14213D" />
-  <path d="M18 46V18L34 36V18" stroke="url(#novaGrad)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
-  <circle cx="45" cy="43" r="5" fill="#0891B2" />
+  <path d="M20 18V46M20 32L36 18M25 28L38 46" stroke="url(#kromaGrad)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="46" cy="20" r="4.5" fill="#0F766E" />
 </svg>

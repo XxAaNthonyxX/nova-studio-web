@@ -10,41 +10,41 @@ const NAV_LINKS = [
 
 const SERVICES = [
   {
-    id: 'diseno-visual',
+    id: 'diseno-ux-ui',
     index: '01',
-    title: 'Diseño visual',
+    title: 'Diseño de interfaces UX/UI',
     description:
-      'Creamos interfaces editoriales y sistemas de diseño escalables que priorizan la claridad, la jerarquía visual y la usabilidad en cualquier pantalla.',
+      'Estructuramos experiencias claras y sistemas de diseño modulares que reducen la fricción y mejoran la lectura en cada pantalla.',
     deliverables: [
-      'Arquitectura de información y wireframes',
-      'Sistemas de diseño y librerías de componentes',
-      'Prototipos interactivos centrados en producto',
+      'Flujos de usuario y prototipos navegables',
+      'Componentes documentados y tokens visuales',
+      'Pruebas de usabilidad y accesibilidad',
     ],
     iconType: 'design',
   },
   {
     id: 'desarrollo-web',
     index: '02',
-    title: 'Desarrollo web',
+    title: 'Desarrollo web a medida',
     description:
-      'Construimos sitios y aplicaciones web rápidos, accesibles y semánticos, con código limpio preparado para crecer junto a tu negocio.',
+      'Implementamos sitios y aplicaciones web veloces, semánticas y adaptables, priorizando código mantenible y estándares modernos.',
     deliverables: [
-      'Frontend moderno responsive y accesible',
-      'Optimización de rendimiento y carga',
-      'Componentes reutilizables y mantenibles',
+      'Arquitectura frontend responsive en React',
+      'Optimización de carga y SEO técnico',
+      'Integración limpia de interfaces interactivas',
     ],
     iconType: 'code',
   },
   {
     id: 'identidad-digital',
     index: '03',
-    title: 'Identidad digital',
+    title: 'Identidad digital estratégica',
     description:
-      'Definimos lenguajes visuales coherentes, tipografías con carácter y sistemas cromáticos memorables adaptados al entorno digital.',
+      'Construimos lenguajes visuales distintivos, paletas con alto contraste y tipografía coherente para marcas digitales contemporáneas.',
     deliverables: [
-      'Dirección de arte y estilo editorial',
-      'Guías de marca y tono visual digital',
-      'Aplicaciones gráficas y microinteracciones',
+      'Dirección de arte y sistema cromático',
+      'Guías de estilo y uso tipográfico digital',
+      'Recursos gráficos vectoriales ligeros',
     ],
     iconType: 'brand',
   },
@@ -137,6 +137,20 @@ const PROJECTS = [
     tags: ['Branding', 'Identidad', 'Sistema visual'],
     artworkType: 'orbit',
   },
+  {
+    id: 'nexus-educa',
+    title: 'Nexus Educa',
+    clientMeta: 'Plataforma educativa · 2026',
+    category: 'Web',
+    description:
+      'Aula virtual ligera y catálogo interactivo de cursos con seguimiento de progreso y diseño adaptable para estudio móvil.',
+    challenge:
+      'Facilitar la navegación entre módulos y lecciones sin sobrecargar la interfaz en dispositivos básicos.',
+    solution:
+      'Interfaz progresiva en React con tarjetas claras, filtros rápidos y alto contraste tipográfico.',
+    tags: ['Web', 'Educación', 'React'],
+    artworkType: 'campus',
+  },
 ]
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
@@ -215,14 +229,14 @@ function ProjectArtwork({ type }) {
         />
         <path
           d="M72 118L148 64L224 102L292 48"
-          stroke="#0891B2"
+          stroke="#0F766E"
           strokeWidth="3.5"
           strokeLinecap="round"
         />
-        <circle cx="72" cy="118" r="10" fill="#6D28D9" />
-        <circle cx="148" cy="64" r="12" fill="#0891B2" />
+        <circle cx="72" cy="118" r="10" fill="#1D4ED8" />
+        <circle cx="148" cy="64" r="12" fill="#0F766E" />
         <circle cx="224" cy="102" r="9" fill="#F8FAFC" />
-        <circle cx="292" cy="48" r="11" fill="#6D28D9" />
+        <circle cx="292" cy="48" r="11" fill="#1D4ED8" />
       </svg>
     )
   }
@@ -240,10 +254,10 @@ function ProjectArtwork({ type }) {
           strokeLinejoin="round"
         />
         <rect x="184" y="34" width="144" height="14" rx="7" fill="#14213D" />
-        <rect x="184" y="62" width="110" height="10" rx="5" fill="#6D28D9" opacity="0.7" />
+        <rect x="184" y="62" width="110" height="10" rx="5" fill="#1D4ED8" opacity="0.7" />
         <rect x="184" y="88" width="132" height="8" rx="4" fill="#CBD5E1" />
         <rect x="184" y="106" width="96" height="8" rx="4" fill="#CBD5E1" />
-        <circle cx="308" cy="134" r="16" fill="#0891B2" opacity="0.22" />
+        <circle cx="308" cy="134" r="16" fill="#0F766E" opacity="0.22" />
       </svg>
     )
   }
@@ -253,16 +267,16 @@ function ProjectArtwork({ type }) {
       <svg viewBox="0 0 360 180" fill="none" aria-hidden="true">
         <rect width="360" height="180" rx="12" fill="#EEF2FF" />
         <rect x="30" y="34" width="176" height="112" rx="14" fill="#14213D" />
-        <rect x="48" y="54" width="54" height="10" rx="5" fill="#0891B2" />
+        <rect x="48" y="54" width="54" height="10" rx="5" fill="#0F766E" />
         <rect x="48" y="76" width="118" height="16" rx="6" fill="#F8FAFC" opacity="0.9" />
-        <rect x="48" y="114" width="70" height="10" rx="5" fill="#6D28D9" />
+        <rect x="48" y="114" width="70" height="10" rx="5" fill="#1D4ED8" />
         <rect x="224" y="24" width="108" height="58" rx="12" fill="#FFFFFF" />
-        <rect x="240" y="42" width="76" height="8" rx="4" fill="#6D28D9" />
+        <rect x="240" y="42" width="76" height="8" rx="4" fill="#1D4ED8" />
         <rect x="240" y="58" width="50" height="8" rx="4" fill="#CBD5E1" />
         <rect x="224" y="96" width="108" height="60" rx="12" fill="#FFFFFF" />
         <path
           d="M240 138L264 118L286 128L314 110"
-          stroke="#0891B2"
+          stroke="#0F766E"
           strokeWidth="3.5"
           strokeLinecap="round"
         />
@@ -275,8 +289,8 @@ function ProjectArtwork({ type }) {
       <svg viewBox="0 0 360 180" fill="none" aria-hidden="true">
         <defs>
           <linearGradient id="waveGrad" x1="20" y1="20" x2="340" y2="160" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#6D28D9" />
-            <stop offset="100%" stopColor="#0891B2" />
+            <stop offset="0%" stopColor="#1D4ED8" />
+            <stop offset="100%" stopColor="#0F766E" />
           </linearGradient>
         </defs>
         <rect width="360" height="180" rx="12" fill="#0F172A" />
@@ -293,7 +307,7 @@ function ProjectArtwork({ type }) {
           strokeLinecap="round"
         />
         <rect x="28" y="24" width="84" height="14" rx="7" fill="rgba(255,255,255,0.14)" />
-        <circle cx="318" cy="34" r="9" fill="#0891B2" />
+        <circle cx="318" cy="34" r="9" fill="#0F766E" />
       </svg>
     )
   }
@@ -302,15 +316,33 @@ function ProjectArtwork({ type }) {
     return (
       <svg viewBox="0 0 360 180" fill="none" aria-hidden="true">
         <rect width="360" height="180" rx="12" fill="#FFFFFF" />
-        <rect x="24" y="24" width="96" height="132" rx="10" fill="#6D28D9" opacity="0.12" />
-        <rect x="40" y="44" width="64" height="12" rx="6" fill="#6D28D9" />
+        <rect x="24" y="24" width="96" height="132" rx="10" fill="#1D4ED8" opacity="0.12" />
+        <rect x="40" y="44" width="64" height="12" rx="6" fill="#1D4ED8" />
         <rect x="40" y="68" width="52" height="8" rx="4" fill="#64748B" opacity="0.45" />
         <rect x="136" y="24" width="200" height="60" rx="10" fill="#14213D" />
         <rect x="154" y="44" width="112" height="10" rx="5" fill="#F8FAFC" />
-        <rect x="154" y="62" width="76" height="7" rx="3.5" fill="#0891B2" />
+        <rect x="154" y="62" width="76" height="7" rx="3.5" fill="#0F766E" />
         <rect x="136" y="96" width="94" height="60" rx="10" fill="#F1F5F9" />
-        <rect x="242" y="96" width="94" height="60" rx="10" fill="#0891B2" opacity="0.16" />
-        <circle cx="289" cy="126" r="15" fill="#0891B2" />
+        <rect x="242" y="96" width="94" height="60" rx="10" fill="#0F766E" opacity="0.16" />
+        <circle cx="289" cy="126" r="15" fill="#0F766E" />
+      </svg>
+    )
+  }
+
+  if (type === 'campus') {
+    return (
+      <svg viewBox="0 0 360 180" fill="none" aria-hidden="true">
+        <rect width="360" height="180" rx="12" fill="#EFF6FF" />
+        <rect x="28" y="28" width="132" height="124" rx="12" fill="#14213D" />
+        <rect x="46" y="48" width="68" height="10" rx="5" fill="#F8FAFC" />
+        <rect x="46" y="70" width="96" height="8" rx="4" fill="#94A3B8" opacity="0.65" />
+        <rect x="46" y="114" width="76" height="18" rx="9" fill="#0F766E" />
+        <rect x="176" y="28" width="156" height="54" rx="12" fill="#FFFFFF" />
+        <rect x="194" y="46" width="84" height="8" rx="4" fill="#1D4ED8" />
+        <rect x="194" y="62" width="112" height="6" rx="3" fill="#CBD5E1" />
+        <rect x="176" y="96" width="156" height="56" rx="12" fill="#FFFFFF" />
+        <rect x="194" y="114" width="64" height="8" rx="4" fill="#0F766E" />
+        <rect x="194" y="130" width="98" height="6" rx="3" fill="#CBD5E1" />
       </svg>
     )
   }
@@ -318,11 +350,11 @@ function ProjectArtwork({ type }) {
   return (
     <svg viewBox="0 0 360 180" fill="none" aria-hidden="true">
       <rect width="360" height="180" rx="12" fill="#F8FAFC" />
-      <circle cx="180" cy="90" r="64" stroke="#6D28D9" strokeOpacity="0.22" strokeWidth="2" />
-      <circle cx="180" cy="90" r="42" stroke="#0891B2" strokeOpacity="0.45" strokeWidth="2" />
+      <circle cx="180" cy="90" r="64" stroke="#1D4ED8" strokeOpacity="0.22" strokeWidth="2" />
+      <circle cx="180" cy="90" r="42" stroke="#0F766E" strokeOpacity="0.45" strokeWidth="2" />
       <circle cx="180" cy="90" r="20" fill="#14213D" />
-      <circle cx="236" cy="54" r="11" fill="#6D28D9" />
-      <circle cx="122" cy="126" r="13" fill="#0891B2" />
+      <circle cx="236" cy="54" r="11" fill="#1D4ED8" />
+      <circle cx="122" cy="126" r="13" fill="#0F766E" />
     </svg>
   )
 }
@@ -345,12 +377,12 @@ function HeroComposition() {
         >
           <defs>
             <linearGradient id="heroGradMain" x1="40" y1="30" x2="380" y2="390" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stopColor="#6D28D9" />
-              <stop offset="100%" stopColor="#0891B2" />
+              <stop offset="0%" stopColor="#1D4ED8" />
+              <stop offset="100%" stopColor="#0F766E" />
             </linearGradient>
             <linearGradient id="heroGradSoft" x1="80" y1="80" x2="340" y2="340" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stopColor="#6D28D9" stopOpacity="0.16" />
-              <stop offset="100%" stopColor="#0891B2" stopOpacity="0.18" />
+              <stop offset="0%" stopColor="#1D4ED8" stopOpacity="0.16" />
+              <stop offset="100%" stopColor="#0F766E" stopOpacity="0.18" />
             </linearGradient>
           </defs>
 
@@ -382,8 +414,8 @@ function HeroComposition() {
             rx="20"
             fill="#14213D"
           />
-          <circle cx="84" cy="108" r="5" fill="#6D28D9" />
-          <circle cx="102" cy="108" r="5" fill="#0891B2" />
+          <circle cx="84" cy="108" r="5" fill="#1D4ED8" />
+          <circle cx="102" cy="108" r="5" fill="#0F766E" />
           <circle cx="120" cy="108" r="5" fill="#64748B" />
 
           <rect x="80" y="136" width="136" height="16" rx="8" fill="#F8FAFC" />
@@ -393,7 +425,7 @@ function HeroComposition() {
           {/* Barra de espectro degradada */}
           <rect x="80" y="216" width="236" height="36" rx="12" fill="rgba(248, 250, 252, 0.08)" />
           <rect x="92" y="228" width="138" height="12" rx="6" fill="url(#heroGradMain)" />
-          <circle cx="294" cy="234" r="8" fill="#0891B2" />
+          <circle cx="294" cy="234" r="8" fill="#0F766E" />
 
           {/* Tarjeta modular inferior derecha */}
           <rect
@@ -406,7 +438,7 @@ function HeroComposition() {
             stroke="#14213D"
             strokeOpacity="0.1"
           />
-          <rect x="198" y="268" width="74" height="10" rx="5" fill="#6D28D9" />
+          <rect x="198" y="268" width="74" height="10" rx="5" fill="#1D4ED8" />
           <path
             d="M198 334L236 304L268 320L308 286L348 302"
             stroke="url(#heroGradMain)"
@@ -414,11 +446,11 @@ function HeroComposition() {
             strokeLinecap="round"
             strokeLinejoin="round"
           />
-          <circle cx="308" cy="286" r="6" fill="#0891B2" />
+          <circle cx="308" cy="286" r="6" fill="#0F766E" />
 
           {/* Acentos geométricos */}
           <circle cx="344" cy="128" r="18" fill="url(#heroGradMain)" />
-          <rect x="44" y="302" width="44" height="44" rx="14" fill="#0891B2" opacity="0.18" />
+          <rect x="44" y="302" width="44" height="44" rx="14" fill="#0F766E" opacity="0.18" />
         </svg>
 
         <div className="hero-floating-tag hero-floating-tag--bottom">
@@ -544,23 +576,23 @@ function App() {
           <a
             href="#inicio"
             className="brand-logo"
-            aria-label="NOVA Studio, ir al inicio"
+            aria-label="Kroma Studio, ir al inicio"
             onClick={handleNavLinkClick}
           >
             <span className="brand-mark" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
                 <path
-                  d="M5 18V6L13 14V6"
+                  d="M7 6V18M7 12L14.5 6M9.5 10L15.5 18"
                   stroke="#F8FAFC"
                   strokeWidth="2.4"
                   strokeLinecap="round"
                   strokeLinejoin="round"
                 />
-                <circle cx="18.5" cy="16.5" r="2.5" fill="#0891B2" />
+                <circle cx="18.5" cy="7" r="2.2" fill="#0F766E" />
               </svg>
             </span>
             <span className="brand-wordmark">
-              <span className="brand-nova">NOVA</span>
+              <span className="brand-nova">KROMA</span>
               <span className="brand-slash" aria-hidden="true">
                 /
               </span>
@@ -726,7 +758,7 @@ function App() {
                     className="card-action-btn"
                     onClick={() =>
                       prefillContactAndScroll(
-                        `Hola NOVA Studio, me gustaría consultar sobre el servicio de ${service.title}.`
+                        `Hola Kroma Studio, me gustaría consultar sobre el servicio de ${service.title}.`
                       )
                     }
                   >
@@ -1042,7 +1074,7 @@ function App() {
                 className="btn-primary"
                 onClick={() =>
                   prefillContactAndScroll(
-                    `Hola NOVA Studio, me interesa un proyecto similar a ${selectedProject.title} (${selectedProject.category}).`
+                    `Hola Kroma Studio, me interesa un proyecto similar a ${selectedProject.title} (${selectedProject.category}).`
                   )
                 }
               >
@@ -1057,14 +1089,14 @@ function App() {
         <div className="container footer-inner">
           <div className="footer-brand">
             <span className="brand-wordmark">
-              <span className="brand-nova">NOVA</span>
+              <span className="brand-nova">KROMA</span>
               <span className="brand-slash" aria-hidden="true">
                 /
               </span>
               <span className="brand-studio">STUDIO</span>
             </span>
             <p className="footer-copy">
-              © {CURRENT_YEAR} NOVA Studio. Proyecto de demostración de diseño y desarrollo web.
+              © {CURRENT_YEAR} Kroma Studio. Proyecto de demostración de diseño y desarrollo web.
             </p>
           </div>
 
